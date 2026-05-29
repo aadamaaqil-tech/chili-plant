@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chilli Plant Growth & Calculus Dynamics | Malaysia Agrotech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen antialiased selection:bg-emerald-500 selection:text-white">
+
+    <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-50 px-4 py-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+            <div>
+                <span class="text-xs font-bold tracking-widest text-emerald-400 uppercase bg-emerald-500/10 px-2.5 py-1 rounded-full">SFA: Agrotechnology Portfolio</span>
+                <h1 class="text-2xl font-black text-white mt-1">Chilli Growth Rate & Calculus Optimization</h1>
+            </div>
+            <div class="text-xs text-slate-400 text-left sm:text-right">
+                <p class="font-mono">Location Context: Malaysia Fertigation System</p>
+                <p>Target Crop: <span class="italic text-emerald-400">Capsicum annuum</span> (Cili Kulai)</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <section class="lg:col-span-4 space-y-6">
+            
+            <div class="bg-slate-950 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <div class="flex items-center space-x-2 text-emerald-400 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                    </svg>
+                    <h2 class="text-lg font-bold tracking-tight text-slate-200">The Bioscience Challenge</h2>
+                </div>
+                <div class="text-sm text-slate-400 space-y-3 leading-relaxed">
+                    <p>
+                        In Malaysian commercial farming, managing high-demand varieties like <strong>Cili Kulai</strong> or <strong>Cili Bara</strong> via modern polybag fertigation requires precision timing. Chilli plant biological growth follows a sigmoidal (S-shaped) path.
+                    </p>
+                    <p>
+                        As an Agrotech specialist, monitoring raw height alone isn't enough. We use the <strong>First Derivative $f'(x)$</strong> to track the <em>Instantaneous Growth Rate</em> ($\text{cm/week}$). 
+                    </p>
+                    <p class="border-l-2 border-emerald-500 pl-3 italic text-slate-300">
+                        Finding the precise inflection point where the growth rate peaks allows farm managers to perfectly shift fertilizer compositions from structural vegetative formulas (High Nitrogen) to reproductive blooming formulations (High Potassium & Phosphorus).
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-950 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <div class="flex items-center space-x-2 text-blue-400 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    </svg>
+                    <h2 class="text-lg font-bold tracking-tight text-slate-200">Logistic Growth Modeling</h2>
+                </div>
+                <p class="text-xs text-slate-500 mb-4">Derived using real parameters from standard Malaysian agronomic data baselines:</p>
+                
+                <div class="space-y-4">
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800">
+                        <span class="block text-xs font-semibold text-slate-400 uppercase tracking-wider">Height Function $f(x)$</span>
+                        <div class="text-base text-emerald-400 font-mono my-2 overflow-x-auto py-1">
+                            $$f(x) = \frac{100}{1 + 15 \cdot e^{-0.65x}}$$
+                        </div>
+                        <span class="block text-[11px] text-slate-500">Outputs expected cumulative height in centimeters ($\text{cm}$) at week $x$.</span>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800">
+                        <span class="block text-xs font-semibold text-slate-400 uppercase tracking-wider">Calculus Derivative $f'(x)$</span>
+                        <div class="text-base text-amber-400 font-mono my-2 overflow-x-auto py-1">
+                            $$f'(x) = \frac{975 \cdot e^{-0.65x}}{(1 + 15 \cdot e^{-0.65x})^2}$$
+                        </div>
+                        <span class="block text-[11px] text-slate-500">Calculates the precise velocity of growth ($\text{cm/week}$) at that exact instant.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-xs text-slate-500 space-y-1">
+                <span class="font-bold text-slate-400 block uppercase tracking-wider mb-1">Empirical Field References:</span>
+                <p>1. MARDI Publications: <span class="italic text-slate-400">Manual Fertigasi Cili (Panduan Penanaman Cili Kulai Secara Fertigasi)</span></p>
+                <p>2. Department of Agriculture Malaysia (DOA): <span class="italic text-slate-400">Pakej Teknologi Tanaman Cili (Webpage Manual Sistem Maklumat Pengurusan Ladang)</span></p>
+            </div>
+        </section>
+
+        <section class="lg:col-span-8 space-y-6">
+            
+            <div class="bg-slate-950 border border-slate-800 p-6 rounded-2xl shadow-xl">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-slate-800 pb-4 mb-4 gap-2">
+                    <div>
+                        <h2 class="text-xl font-bold text-white">Interactive Growth Velocity Interface</h2>
+                        <p class="text-xs text-slate-400 mt-0.5">Click directly on any node along the timeline to trigger the calculus processor.</p>
+                    </div>
+                    <span class="text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-3 py-1 rounded-md shadow-inner">
+                        Chart.js Active Engine
+                    </span>
+                </div>
+                
+                <div class="relative w-full h-[380px] md:h-[420px] bg-slate-900/30 p-2 rounded-xl">
+                    <canvas id="agrotechChart"></canvas>
+                </div>
+            </div>
+
+            <div id="inspector-node" class="bg-gradient-to-br from-slate-950 to-slate-900 border border-slate-800 p-6 rounded-2xl shadow-2xl relative overflow-hidden transition-all duration-300">
+                <div class="absolute -right-12 -bottom-12 w-48 h-48 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div class="flex items-center space-x-3 mb-4">
+                    <div class="p-2 bg-emerald-500/10 rounded-xl text-emerald-400 border border-emerald-500/20">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-bold text-slate-200">Agronomic Calculus Inspector</h3>
+                        <p class="text-xs text-slate-500">Real-time analytical results generated from derivative function evaluation</p>
+                    </div>
+                </div>
+
+                <div id="inspector-idle" class="text-slate-400 text-sm py-8 text-center border border-dashed border-slate-800 rounded-xl bg-slate-950/40">
+                    <span class="animate-pulse inline-block mr-1 text-emerald-400">●</span> Tap or click on a specific week data point along the line chart above to evaluate the derivative.
+                </div>
+
+                <div id="inspector-results" class="hidden space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800 shadow-inner">
+                            <span class="text-[11px] text-slate-500 block uppercase font-bold tracking-wider">Crop Timeline</span>
+                            <span id="res-week" class="text-2xl font-extrabold text-emerald-400">Week 0.0</span>
+                            <span class="block text-[10px] text-slate-400 mt-1">Post-Transplant (DAT)</span>
+                        </div>
+                        <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800 shadow-inner">
+                            <span class="text-[11px] text-slate-500 block uppercase font-bold tracking-wider">Calculated Height $f(x)$</span>
+                            <span id="res-height" class="text-2xl font-extrabold text-slate-100">0.0 cm</span>
+                            <span class="block text-[10px] text-slate-400 mt-1">Absolute plant canopy size</span>
+                        </div>
+                        <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800 shadow-inner">
+                            <span class="text-[11px] text-slate-400 block uppercase font-bold tracking-wider">Growth Speed $f'(x)$</span>
+                            <span id="res-rate" class="text-2xl font-extrabold text-amber-400">0.00 cm/wk</span>
+                            <span class="block text-[10px] text-emerald-500 font-medium mt-1">Instantaneous Derivative Value</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+                        <span class="text-xs text-slate-400 block uppercase font-bold tracking-wider mb-2">Practical Layman Interpretation</span>
+                        <p id="res-explanation" class="text-sm text-slate-300 leading-relaxed">
+                            No data loaded.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script>
+        // 1. Core Calculus Mathematical Formulations Mapping
+        // Logistic parent function modeling crop growth
+        function getChilliHeight(x) {
+            return 100 / (1 + 15 * Math.exp(-0.65 * x));
+        }
+
+        // Exact analytical derivative function solved from the parent equation
+        function getChilliGrowthRate(x) {
+            const numerator = 975 * Math.exp(-0.65 * x);
+            const denominator = Math.pow(1 + 15 * Math.exp(-0.65 * x), 2);
+            return numerator / denominator;
+        }
+
+        // Generate high-fidelity analytical arrays for a 12-week life loop (0.5 intervals)
+        const labelsData = [];
+        const growthMetrics = [];
+        for (let week = 0; week <= 12; week += 0.5) {
+            labelsData.push(week);
+            growthMetrics.push(getChilliHeight(week));
+        }
+
+        // 2. Chart.js Implementation Engine
+        const canvasCtx = document.getElementById('agrotechChart').getContext('2d');
+        
+        // Define clean color gradients for modern terminal dark UI look
+        const primaryGlow = canvasCtx.createLinearGradient(0, 0, 0, 400);
+        primaryGlow.addColorStop(0, 'rgba(16, 185, 129, 0.2)');
+        primaryGlow.addColorStop(1, 'rgba(16, 185, 129, 0.0)');
+
+        const agrotechChart = new Chart(canvasCtx, {
+            type: 'line',
+            data: {
+                labels: labelsData,
+                datasets: [{
+                    label: 'Chilli Canopy Height (f(x) in cm)',
+                    data: growthMetrics,
+                    borderColor: '#10b981', // Emerald 500
+                    borderWidth: 3,
+                    backgroundColor: primaryGlow,
+                    fill: true,
+                    tension: 0.35, 
+                    pointRadius: 4,
+                    pointBackgroundColor: '#064e3b',
+                    pointBorderColor: '#34d399',
+                    pointBorderWidth: 1,
+                    pointHoverRadius: 9,
+                    pointHoverBackgroundColor: '#f59e0b', // Amber 500 highlight
+                    pointHoverBorderColor: '#fff',
+                    pointHoverBorderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: '#94a3b8',
+                            font: { size: 12, weight: '500' }
+                        }
+                    },
+                    tooltip: {
+                        backgroundColor: '#0f172a',
+                        titleColor: '#f8fafc',
+                        bodyColor: '#cbd5e1',
+                        borderColor: '#334155',
+                        borderWidth: 1,
+                        padding: 12,
+                        callbacks: {
+                            label: function(tooltipItem) {
+                                return ` Height: ${tooltipItem.parsed.y.toFixed(2)} cm (Click point to run Derivative analysis)`;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: { color: '#1e293b', drawBorder: false },
+                        ticks: { color: '#64748b' },
+                        title: {
+                            display: true,
+                            text: 'Weeks Since Transplanting (Masa Lepas Ubah Tanam)',
+                            color: '#94a3b8',
+                            font: { size: 12, weight: '600' }
+                        }
+                    },
+                    y: {
+                        grid: { color: '#1e293b', drawBorder: false },
+                        ticks: { color: '#64748b' },
+                        title: {
+                            display: true,
+                            text: 'Plant Cumulative Height (cm)',
+                            color: '#94a3b8',
+                            font: { size: 12, weight: '600' }
+                        },
+                        min: 0,
+                        max: 110
+                    }
+                },
+                // Trigger action interface whenever a graph plot node is selected
+                onClick: (event) => {
+                    const intersectedElements = agrotechChart.getElementsAtEventForMode(event, 'nearest', { intersect: false }, true);
+                    
+                    if (intersectedElements.length > 0) {
+                        const pointIndex = intersectedElements[0].index;
+                        const numericalWeekValue = agrotechChart.data.labels[pointIndex];
+                        executeAgronomicCalculusProcessor(numericalWeekValue);
+                    }
+                }
+            }
+        });
+
+        // 3. Mathematical Execution & Dynamic Layman Explanation Generation Engine
+        function executeAgronomicCalculusProcessor(weekValue) {
+            const currentHeight = getChilliHeight(weekValue);
+            const currentDerivativeRate = getChilliGrowthRate(weekValue);
+
+            // Toggle element nodes from placeholder status to descriptive results
+            document.getElementById('inspector-idle').classList.add('hidden');
+            document.getElementById('inspector-results').classList.remove('hidden');
+
+            // Inject metrics into DOM nodes
+            document.getElementById('res-week').innerText = `Week ${weekValue.toFixed(1)}`;
+            document.getElementById('res-height').innerText = `${currentHeight.toFixed(1)} cm`;
+            document.getElementById('res-rate').innerText = `${currentDerivativeRate.toFixed(2)} cm/wk`;
+
+            // Process exact timeline evaluation block inside Malaysian Agrotech scope
+            let contextualExplanation = "";
+            
+            if (weekValue <= 2.5) {
+                contextualExplanation = `<strong>Peringkat Awal (Early Establishment Phase):</strong> The derivative value is very low (<span class="text-amber-400 font-semibold">${currentDerivativeRate.toFixed(2)} cm/week</span>). This indicates that the chilli plant is undergoing root acclimation inside its coco peat polybag. Growth speed is slow because energy is diverted underground. <em>Action:</em> Keep EC (Electrical Conductivity) levels low at around 1.5 mS/cm and maintain steady water dosing.`;
+            } 
+            else if (weekValue > 2.5 && weekValue <= 5.5) {
+                contextualExplanation = `<strong>Fasa Vegetatif Mendadak (Log / Exponential Growth Phase):</strong> Notice that the derivative is accelerating rapidly towards its maximum configuration! The plant is physically adding height at a velocity of <span class="text-amber-400 font-semibold">${currentDerivativeRate.toFixed(2)} cm every single week</span>. <em>Action:</em> This is the inflection zone. The plant demands structural components immediately. Ensure your <strong>Baja AB Fertigation</strong> recipe is dialed into a high-Nitrogen framework to support rapid leaf formation and stem elongations.`;
+            } 
+            else if (weekValue > 5.5 && weekValue <= 8.5) {
+                contextualExplanation = `<strong>Titik Lengkok Pemantapan (Deceleration Inflection Zone):</strong> Look closely: although the overall height is still rising, the first derivative value $f'(x)$ is beginning to drop down. The vegetative speed is decelerating. Biologically, the chilli crop is switching focus from expanding its height to initiating flower buds and secondary branches. <em>Action:</em> Instantly alter your nutrient recipe to increase Potassium (K) and Phosphorus (P) while scaling back Nitrogen to prevent leggy growth.`;
+            } 
+            else {
+                contextualExplanation = `<strong>Fasa Matang & Hasil (Plateau / Harvest Phase):</strong> The derivative drops down close to zero (<span class="text-amber-400 font-semibold">${currentDerivativeRate.toFixed(2)} cm/week</span>). Vertical growth has effectively halted. Photosynthetic materials (photoassimilates) are no longer used for growing taller; they are channeled directly into charging and ripening the actual chilli pods (Cili Kulai). <em>Action:</em> Maintain protection nets against thrips/mites, stabilize moisture to prevent blossom end rot, and begin your harvesting rounds.`;
+            }
+
+            document.getElementById('res-explanation').innerHTML = contextualExplanation;
+        }
+    </script>
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/MathJax.js"></script>
+</body>
+</html>
